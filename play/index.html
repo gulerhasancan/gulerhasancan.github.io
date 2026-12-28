@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Football Club Empire</title>
+<script>
+/* One address for both stores: an iPhone or iPad goes to the App Store, an Android phone to Google Play.
+   A computer stays here and picks. The buttons stay under it for a browser that blocks the jump. */
+(function () {
+  var ua = navigator.userAgent;
+  var apple = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (apple) location.replace('https://apps.apple.com/app/id6822200795');
+  else if (/Android/i.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.hasancanguler.footballclubempire');
+})();
+</script>
+<meta name="description" content="You don't pick the team. You own the club. Free on iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Football Club Empire">
+<meta property="og:description" content="You don't pick the team. You own the club. Free on iPhone and Android.">
+<meta property="og:url" content="https://gulerhasancan.github.io/play/">
+<meta property="og:image" content="https://gulerhasancan.github.io/play/ticket.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  @font-face { font-family: Manrope; font-weight: 800; font-display: swap; src: url("manrope-extrabold.ttf"); }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 32px 20px;
+    font: 800 18px/1.2 Manrope, -apple-system, "Segoe UI", Roboto, sans-serif; color: #0B0E12;
+    background: repeating-linear-gradient(120deg, #2FA05B 0 86px, #2A9453 86px 172px); }
+  main { width: 100%; max-width: 420px; }
+  .top { background: #E8B93A; border-radius: 22px 22px 0 0; padding: 30px 0 28px; --y: 100%; }
+  .top svg { width: 116px; display: block; margin: 0 auto; }
+  .base { background: #F0EDE4; border-radius: 0 0 22px 22px; padding: 36px 28px 28px; --y: 0%; }
+  .top, .base { -webkit-mask: radial-gradient(circle 18px at 0 var(--y), #0000 97%, #000) 0 0 / 51% 100% no-repeat, radial-gradient(circle 18px at 100% var(--y), #0000 97%, #000) 100% 0 / 51% 100% no-repeat;
+    mask: radial-gradient(circle 18px at 0 var(--y), #0000 97%, #000) 0 0 / 51% 100% no-repeat, radial-gradient(circle 18px at 100% var(--y), #0000 97%, #000) 100% 0 / 51% 100% no-repeat; }
+  .tear { position: relative; z-index: 1; height: 6px; margin: -3px 24px -3px 32px; background: linear-gradient(90deg, #0B0E12 60%, #0000 0) 0 0 / 20px 100% round; }
+  h1 { font-size: 34px; line-height: 1.08; letter-spacing: -.035em; margin-bottom: 26px; }
+  a { display: block; text-align: center; text-decoration: none; color: #F0EDE4; background: #0B0E12; border-radius: 14px; padding: 18px; font-size: 20px; }
+  a + a { margin-top: 12px; }
+  a:hover { background: #1F7E45; } a:focus-visible { outline: 4px solid #1F7E45; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><svg viewBox="0 0 184 106" aria-hidden="true"><path fill="#0B0E12" d="M0 20 46 62 92 0 138 62 184 20 170 106H14Z"/></svg></div>
+  <div class="tear"></div>
+  <div class="base">
+    <h1>Football Club Empire</h1>
+    <a href="https://apps.apple.com/app/id6822200795">App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=com.hasancanguler.footballclubempire">Google Play</a>
+  </div>
+</main>
+</body>
+</html>
